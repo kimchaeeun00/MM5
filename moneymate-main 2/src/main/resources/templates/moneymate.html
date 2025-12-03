@@ -1590,7 +1590,7 @@ function addEmojis(type){
     setTimeout(()=>{ span.style.opacity='1'; span.style.transform='translateY(-6px)'; }, i*100);
   });
 }
-$('#dailyCheck').addEventListener('click',()=>{
+$('#dailyCheck2').addEventListener('click',()=>{
   if(!currentUser){ showToast('로그인 후 사용 가능합니다.'); return; }
   const today = new Date().toISOString().slice(0,10);
   if(dogState.lastCheck===today){
